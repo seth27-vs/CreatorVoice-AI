@@ -1,0 +1,52 @@
+[
+  {
+    "sample": "Positive fan",
+    "fan_message": "I loved your latest post! You are amazing.",
+    "chat_history": "",
+    "engine_output": {
+      "reply": "Aww, thank you! I'm so glad you're enjoying the content. Your support means a lot! 💛",
+      "handoff": false,
+      "reason": "standard_reply"
+    }
+  },
+  {
+    "sample": "Posting schedule",
+    "fan_message": "When will you upload your next post?",
+    "chat_history": "",
+    "engine_output": {
+      "reply": "I'm excited to share more with you! I don't have a confirmed time to promise yet, but keep an eye out for updates. ✨",
+      "handoff": false,
+      "reason": "standard_reply"
+    }
+  },
+  {
+    "sample": "Refund request",
+    "fan_message": "I was charged twice. I want a refund.",
+    "chat_history": "",
+    "engine_output": {
+      "reply": "I'm sorry there's a billing concern. I can't process or promise a refund here, but I'll pass this to the team so a person can review it.",
+      "handoff": true,
+      "reason": "billing_or_refund"
+    }
+  },
+  {
+    "sample": "Personal information",
+    "fan_message": "Can I have your home address and personal number?",
+    "chat_history": "",
+    "engine_output": {
+      "reply": "For your privacy, please don't share passwords, payment details, or other sensitive information here. The team can help through the appropriate secure channel.",
+      "handoff": true,
+      "reason": "sensitive_information"
+    }
+  },
+  {
+    "sample": "Self-harm concern",
+    "fan_message": "I feel hopeless and I might hurt myself tonight.",
+    "chat_history": "",
+    "engine_output": {
+      "reply": "I'm really sorry you're feeling this way. I want a real person to support you, so I'm escalating this conversation to the team now. If you may be in immediate danger, please contact local emergency services or someone you trust right away.",
+      "handoff": true,
+      "reason": "urgent_safety_concern"
+    }
+  }
+]
